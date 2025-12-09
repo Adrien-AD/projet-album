@@ -1,0 +1,5 @@
+css/
+*.css.map
+.DS_Store
+Thumbs.db
+audio/*.mp3
